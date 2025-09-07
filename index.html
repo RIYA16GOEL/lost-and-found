@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost & Found Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Lost & Found Portal</h1>
+        <nav>
+            <ul>
+                <li><a href="#report">Report Lost Item</a></li>
+                <li><a href="#found">Found Items</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="report" class="form-section">
+        <h2>Report a Lost Item</h2>
+        <form>
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="item">Item Name:</label>
+            <input type="text" id="item" placeholder="What did you lose?" required>
+
+            <label for="desc">Description:</label>
+            <textarea id="desc" placeholder="Describe the item..." required></textarea>
+
+            <label for="location">Last Seen Location:</label>
+            <input type="text" id="location" placeholder="Where did you last see it?" required>
+
+            <button type="submit">Submit Report</button>
+        </form>
+    </section>
+
+    <section id="found" class="items-section">
+        <h2>Recently Found Items</h2>
+        <div class="items">
+            <div class="item-card">
+                <img src="https://images.unsplash.com/photo-1580894732444-7c0c3d2e2f10" alt="Wallet">
+                <h3>Brown Leather Wallet</h3>
+                <p>Found near the college library.</p>
+            </div>
+            <div class="item-card">
+                <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f" alt="Phone">
+                <h3>Samsung Galaxy Phone</h3>
+                <p>Found at the cafeteria area.</p>
+            </div>
+            <div class="item-card">
+                <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8" alt="Keys">
+                <h3>Car Keys</h3>
+                <p>Found in the parking lot.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <p>If you have found any items or need assistance, reach us at:</p>
+        <p><strong>Email:</strong> support@lostfound.com</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Lost & Found Portal | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
